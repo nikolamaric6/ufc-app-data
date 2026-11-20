@@ -1,0 +1,47 @@
+[
+  {
+    "id": "ufc-qatar-2026",
+    "title": "UFC QATAR",
+    "mainEvent": "CIRYL GANE (C) VS JOSH HOKIT (#4)",
+    "date": "Nov 28, 2026",
+    "location": "Doha, Qatar",
+    "arena": "Lusail Multipurpose Hall",
+    "posterUrl": "",
+    "fightCard": [
+      "CIRYL GANE (C) VS JOSH HOKIT (#4)",
+      "ISRAEL ADESANYA VS NASSOURDINE IMAVOV",
+      "UMAR NURMAGOMEDOV VS MARLON VERA",
+      "SHAVKAT RAKHMONOV VS IAN MACHADO GARRY",
+      "ALEX PEREIRA VS MAGOMED ANKALAEV"
+    ]
+  },
+  {
+    "id": "ufc-325-las-vegas",
+    "title": "UFC 325: LAS VEGAS",
+    "mainEvent": "ILIA TOPURIA (C) VS MAX HOLLOWAY",
+    "date": "Dec 12, 2026",
+    "location": "Las Vegas, NV, USA",
+    "arena": "T-Mobile Arena",
+    "posterUrl": "",
+    "fightCard": [
+      "ILIA TOPURIA (C) VS MAX HOLLOWAY",
+      "JOSHUA VAN VS BRANDON MORENO",
+      "BELAL MUHAMMAD VS JACK DELLA MADDALENA",
+      "TOM ASPINALL VS CURTIS BLAYDES"
+    ]
+  },
+  {
+    "id": "ufc-london-2027",
+    "title": "UFC FIGHT NIGHT: LONDON",
+    "mainEvent": "LEON EDWARDS VS SEAN BRADY",
+    "date": "Jan 23, 2027",
+    "location": "London, United Kingdom",
+    "arena": "The O2 Arena",
+    "posterUrl": "",
+    "fightCard": [
+      "LEON EDWARDS VS SEAN BRADY",
+      "PADDY PIMBLETT VS RENATO MOICANO",
+      "MOLLY MCCANN VS BRUNA BRASIL"
+    ]
+  }
+]
