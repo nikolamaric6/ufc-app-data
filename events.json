@@ -1,91 +1,68 @@
 [
   {
-    "id": "ufc-qatar-2026",
-    "title": "UFC QATAR",
-    "mainEvent": "CIRYL GANE (C) VS JOSH HOKIT (#4)",
-    "date": "Nov 28, 2026",
-    "location": "Doha, Qatar",
-    "arena": "Lusail Multipurpose Hall",
+    "id": "ufc-334-gane-vs-hokit",
+    "title": "UFC 334: GANE VS. HOKIT",
+    "mainEvent": "CIRYL GANE VS JOSH HOKIT",
+    "date": "Nov 14, 2026",
+    "location": "New York, NY, USA",
+    "arena": "Madison Square Garden",
     "posterUrl": "",
     "fightCard": [
-      "CIRYL GANE (C) VS JOSH HOKIT (#4)",
-      "ISRAEL ADESANYA VS NASSOURDINE IMAVOV",
-      "UMAR NURMAGOMEDOV VS MARLON VERA",
-      "SHAVKAT RAKHMONOV VS IAN MACHADO GARRY",
-      "ALEX PEREIRA VS MAGOMED ANKALAEV"
+      "CIRYL GANE VS JOSH HOKIT",
+      "KAYLA HARRISON VS AMANDA NUNES",
+      "CAIO BORRALHO VS YOUSRI BELGAROUI",
+      "UROS MEDIC VS KEVIN HOLLAND",
+      "LUIS GURULE VS BILAL HASAN"
     ]
   },
   {
-    "id": "ufc-325-las-vegas",
-    "title": "UFC 325: LAS VEGAS",
-    "mainEvent": "ILIA TOPURIA (C) VS MAX HOLLOWAY",
+    "id": "ufc-qatar-prochazka-vs-stirling",
+    "title": "UFC QATAR: PROCHÁZKA VS. STIRLING",
+    "mainEvent": "JIRI PROCHAZKA VS NAVAJO STIRLING",
+    "date": "Nov 21, 2026",
+    "location": "Doha, Qatar",
+    "arena": "ABHA Arena",
+    "posterUrl": "",
+    "fightCard": [
+      "JIRI PROCHAZKA VS NAVAJO STIRLING",
+      "ALJAMAIN STERLING VS KEVIN VALLEJOS",
+      "DAN HOOKER VS BRIAN ORTEGA",
+      "KYOJI HORIGUCHI VS ASU ALMABAYEV",
+      "JARED CANNONIER VS IKRAM ALISKEROV",
+      "ALEKSANDRE TOPURIA VS SANTIAGO LUNA"
+    ]
+  },
+  {
+    "id": "ufc-saudi-arabia-adesanya-vs-kopylov",
+    "title": "UFC SAUDI ARABIA: ADESANYA VS. KOPYLOV",
+    "mainEvent": "ISRAEL ADESANYA VS ROMAN KOPYLOV",
+    "date": "Dec 5, 2026",
+    "location": "Riyadh, Saudi Arabia",
+    "arena": "The Venue",
+    "posterUrl": "",
+    "fightCard": [
+      "ISRAEL ADESANYA VS ROMAN KOPYLOV",
+      "IAN MACHADO GARRY VS YAROSLAV AMOSOV",
+      "LUKE RILEY VS GABRIEL SANTOS",
+      "LEVAN CHOKHELI VS ISLAM DULATOV",
+      "MAIRON SANTOS VS AKBAR ABDULLAEV",
+      "MAGOMED TUCHALOV VS ION CUTELABA"
+    ]
+  },
+  {
+    "id": "ufc-335-oliveira-vs-lopes",
+    "title": "UFC 335: OLIVEIRA VS. LOPES",
+    "mainEvent": "CHARLES OLIVEIRA VS DIEGO LOPES",
     "date": "Dec 12, 2026",
     "location": "Las Vegas, NV, USA",
     "arena": "T-Mobile Arena",
     "posterUrl": "",
     "fightCard": [
-      "ILIA TOPURIA (C) VS MAX HOLLOWAY",
-      "JOSHUA VAN VS BRANDON MORENO",
-      "BELAL MUHAMMAD VS JACK DELLA MADDALENA",
-      "TOM ASPINALL VS CURTIS BLAYDES"
-    ]
-  },
-  {
-    "id": "ufc-london-2027",
-    "title": "UFC FIGHT NIGHT: LONDON",
-    "mainEvent": "LEON EDWARDS VS SEAN BRADY",
-    "date": "Jan 23, 2027",
-    "location": "London, United Kingdom",
-    "arena": "The O2 Arena",
-    "posterUrl": "",
-    "fightCard": [
-      "LEON EDWARDS VS SEAN BRADY",
-      "PADDY PIMBLETT VS RENATO MOICANO",
-      "MOLLY MCCANN VS BRUNA BRASIL"
-    ]
-  },
-  {
-    "id": "ufc-326-sydney",
-    "title": "UFC 326: SYDNEY",
-    "mainEvent": "ALEXANDER VOLKANOVSKI (C) VS DIEGO LOPES",
-    "date": "Feb 14, 2027",
-    "location": "Sydney, Australia",
-    "arena": "Qudos Bank Arena",
-    "posterUrl": "",
-    "fightCard": [
-      "ALEXANDER VOLKANOVSKI (C) VS DIEGO LOPES",
-      "DAN HOOKER VS MATEUSZ GAMROT",
-      "STEVE ERCEG VS KAI KARA-FRANCE",
-      "CARLOS ULBERG VS JAN BLACHOWICZ"
-    ]
-  },
-  {
-    "id": "ufc-paris-2027",
-    "title": "UFC FIGHT NIGHT: PARIS",
-    "mainEvent": "BENOIT SAINT DENIS VS RAFAEL FIZIEV",
-    "date": "Mar 13, 2027",
-    "location": "Paris, France",
-    "arena": "Accor Arena",
-    "posterUrl": "",
-    "fightCard": [
-      "BENOIT SAINT DENIS VS RAFAEL FIZIEV",
-      "NASSOURDINE IMAVOV VS BRENDAN ALLEN",
-      "MANEL KAPE VS ALEXANDRE PANTOJA"
-    ]
-  },
-  {
-    "id": "ufc-327-miami",
-    "title": "UFC 327: MIAMI",
-    "mainEvent": "ISLAM MAKHACHEV (C) VS CARLOS PRATES",
-    "date": "Apr 10, 2027",
-    "location": "Miami, FL, USA",
-    "arena": "Kaseya Center",
-    "posterUrl": "",
-    "fightCard": [
-      "ISLAM MAKHACHEV (C) VS CARLOS PRATES",
-      "SEAN O'MALLEY VS MERAB DVALISHVILI",
-      "JIRI PROCHAZKA VS KHALIL ROUNTREE JR.",
-      "JOAQUIN BUCKLEY VS MICHAEL MORALES"
+      "CHARLES OLIVEIRA VS DIEGO LOPES",
+      "ALEX PEREIRA VS SERGEI PAVLOVICH",
+      "BRANDON MORENO VS CHARLES JOHNSON",
+      "DAMIAN PINAS VS CHRIS EWERT",
+      "KYLER PHILLIPS VS ETHYN EWING"
     ]
   }
 ]
