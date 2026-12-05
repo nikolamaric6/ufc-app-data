@@ -3,12 +3,972 @@
     "name": "Joshua Van",
     "category": "Flyweight • Champion",
     "record": "18-2-0",
-    "customFact": "⚡ MLADA NADA: Izuzetno brz i aktivan borac muva kategorije."
+    "customFact": "⚡ MLADA NADA: Izuzetno brz i aktivan borac muva kategorije, poznat po beskompromisnom tempu i velikom broju razmenjenih udaraca po meču."
+  },
+  {
+    "name": "Manel Kape",
+    "category": "Flyweight • #1 Ranked",
+    "record": "23-7-0",
+    "customFact": null
+  },
+  {
+    "name": "Alexandre Pantoja",
+    "category": "Flyweight • #2 Ranked",
+    "record": "30-7-0",
+    "customFact": null
+  },
+  {
+    "name": "Brandon Royval",
+    "category": "Flyweight • #3 Ranked",
+    "record": "18-9-0",
+    "customFact": null
+  },
+  {
+    "name": "Tatsuro Taira",
+    "category": "Flyweight • #4 Ranked",
+    "record": "18-2-0",
+    "customFact": null
+  },
+  {
+    "name": "Asu Almabayev",
+    "category": "Flyweight • #5 Ranked",
+    "record": "24-3-0",
+    "customFact": null
+  },
+  {
+    "name": "Lone'er Kavanagh",
+    "category": "Flyweight • #6 Ranked",
+    "record": "10-2-0",
+    "customFact": null
+  },
+  {
+    "name": "Ramazan Temirov",
+    "category": "Flyweight • #7 Ranked",
+    "record": "20-3-0",
+    "customFact": null
+  },
+  {
+    "name": "Kyoji Horiguchi",
+    "category": "Flyweight • #8 Ranked",
+    "record": "36-6-0",
+    "customFact": null
+  },
+  {
+    "name": "Amir Albazi",
+    "category": "Flyweight • #9 Ranked",
+    "record": "17-3-0",
+    "customFact": null
+  },
+  {
+    "name": "Brandon Moreno",
+    "category": "Flyweight • #10 Ranked",
+    "record": "24-10-2",
+    "customFact": null
+  },
+  {
+    "name": "Alessandro Costa",
+    "category": "Flyweight",
+    "record": "14-4-0",
+    "customFact": null
+  },
+  {
+    "name": "Kai Kara-France",
+    "category": "Flyweight",
+    "record": "24-11-0",
+    "customFact": null
+  },
+  {
+    "name": "Steve Erceg",
+    "category": "Flyweight",
+    "record": "14-5-0",
+    "customFact": null
+  },
+  {
+    "name": "Tim Elliott",
+    "category": "Flyweight",
+    "record": "23-14-1",
+    "customFact": null
+  },
+  {
+    "name": "Tagir Ulanbekov",
+    "category": "Flyweight",
+    "record": "17-3-0",
+    "customFact": null
+  },
+  {
+    "name": "Petr Yan",
+    "category": "Bantamweight • Champion",
+    "record": "21-5-0",
+    "customFact": "🔥 MAŠINA ZA BOKS: Bivši šampion bantam kategorije, prepoznatljiv po neumoljivom pritisku, razornim bokserskim kombinacijama i odličnoj odbrani od rušenja."
+  },
+  {
+    "name": "Merab Dvalishvili",
+    "category": "Bantamweight • #1 Ranked",
+    "record": "21-5-0",
+    "customFact": null
+  },
+  {
+    "name": "Song Yadong",
+    "category": "Bantamweight • #2 Ranked",
+    "record": "24-9-1",
+    "customFact": null
+  },
+  {
+    "name": "Sean O'Malley",
+    "category": "Bantamweight • #3 Ranked",
+    "record": "18-3-0",
+    "customFact": null
+  },
+  {
+    "name": "Mario Bautista",
+    "category": "Bantamweight • #4 Ranked",
+    "record": "18-3-0",
+    "customFact": null
+  },
+  {
+    "name": "Umar Nurmagomedov",
+    "category": "Bantamweight • #5 Ranked",
+    "record": "20-2-0",
+    "customFact": null
+  },
+  {
+    "name": "Cory Sandhagen",
+    "category": "Bantamweight • #6 Ranked",
+    "record": "18-7-0",
+    "customFact": null
+  },
+  {
+    "name": "David Martínez",
+    "category": "Bantamweight • #7 Ranked",
+    "record": "15-1-0",
+    "customFact": null
+  },
+  {
+    "name": "Raul Rosas Jr.",
+    "category": "Bantamweight • #8 Ranked",
+    "record": "13-1-0",
+    "customFact": null
+  },
+  {
+    "name": "Farid Basharat",
+    "category": "Bantamweight • #9 Ranked",
+    "record": "16-0-0",
+    "customFact": null
+  },
+  {
+    "name": "Marcus McGhee",
+    "category": "Bantamweight • #10 Ranked",
+    "record": "12-2-0",
+    "customFact": null
+  },
+  {
+    "name": "Payton Talbott",
+    "category": "Bantamweight • #11 Ranked",
+    "record": "12-1-0",
+    "customFact": null
+  },
+  {
+    "name": "Montel Jackson",
+    "category": "Bantamweight • #12 Ranked",
+    "record": "16-4-0",
+    "customFact": null
+  },
+  {
+    "name": "Aiemann Zahabi",
+    "category": "Bantamweight • #13 Ranked",
+    "record": "14-3-0",
+    "customFact": null
+  },
+  {
+    "name": "Marlon Vera",
+    "category": "Bantamweight • #14 Ranked",
+    "record": "24-12-1",
+    "customFact": null
+  },
+  {
+    "name": "Bryce Mitchell",
+    "category": "Bantamweight • #15 Ranked",
+    "record": "19-3-0",
+    "customFact": null
+  },
+  {
+    "name": "Kyler Phillips",
+    "category": "Bantamweight",
+    "record": "12-3-0",
+    "customFact": null
+  },
+  {
+    "name": "Said Nurmagomedov",
+    "category": "Bantamweight",
+    "record": "18-3-0",
+    "customFact": null
+  },
+  {
+    "name": "Jonathan Martinez",
+    "category": "Bantamweight",
+    "record": "19-5-0",
+    "customFact": null
+  },
+  {
+    "name": "Ricky Simón",
+    "category": "Bantamweight",
+    "record": "20-5-0",
+    "customFact": null
+  },
+  {
+    "name": "Vinicius Oliveira",
+    "category": "Bantamweight",
+    "record": "21-4-0",
+    "customFact": null
+  },
+  {
+    "name": "Alexander Volkanovski",
+    "category": "Featherweight • Champion",
+    "record": "29-4-0",
+    "customFact": "🐐 MMA LEGENDA: Jedan od najvećih boraca perolake kategorije svih vremena, poznat po neverovatnom kardio treningu, borbenom IQ-u i ratovima za titulu."
+  },
+  {
+    "name": "Movsar Evloev",
+    "category": "Featherweight • #1 Ranked",
+    "record": "18-1-0",
+    "customFact": null
+  },
+  {
+    "name": "Diego Lopes",
+    "category": "Featherweight • #2 Ranked",
+    "record": "28-8-0",
+    "customFact": null
+  },
+  {
+    "name": "Lerone Murphy",
+    "category": "Featherweight • #3 Ranked",
+    "record": "17-1-1",
+    "customFact": null
+  },
+  {
+    "name": "Aljamain Sterling",
+    "category": "Featherweight • #4 Ranked",
+    "record": "26-5-0",
+    "customFact": null
+  },
+  {
+    "name": "Jean Silva",
+    "category": "Featherweight • #5 Ranked",
+    "record": "18-3-0",
+    "customFact": null
+  },
+  {
+    "name": "Arnold Allen",
+    "category": "Featherweight • #6 Ranked",
+    "record": "21-4-0",
+    "customFact": null
+  },
+  {
+    "name": "Pat Sabatini",
+    "category": "Featherweight • #7 Ranked",
+    "record": "22-5-0",
+    "customFact": null
+  },
+  {
+    "name": "Youssef Zalal",
+    "category": "Featherweight • #8 Ranked",
+    "record": "18-6-1",
+    "customFact": null
+  },
+  {
+    "name": "Aaron Pico",
+    "category": "Featherweight • #9 Ranked",
+    "record": "15-5-0",
+    "customFact": null
+  },
+  {
+    "name": "Kevin Vallejos",
+    "category": "Featherweight • #10 Ranked",
+    "record": "18-1-0",
+    "customFact": null
+  },
+  {
+    "name": "Joanderson Brito",
+    "category": "Featherweight • #11 Ranked",
+    "record": "20-5-1",
+    "customFact": null
+  },
+  {
+    "name": "Melquizael Costa",
+    "category": "Featherweight • #12 Ranked",
+    "record": "26-8-0",
+    "customFact": null
+  },
+  {
+    "name": "Steve Garcia",
+    "category": "Featherweight • #13 Ranked",
+    "record": "19-6-0",
+    "customFact": null
+  },
+  {
+    "name": "Jamall Emmers",
+    "category": "Featherweight • #14 Ranked",
+    "record": "23-8-0",
+    "customFact": null
+  },
+  {
+    "name": "Yair Rodriguez",
+    "category": "Featherweight",
+    "record": "19-5-0",
+    "customFact": null
+  },
+  {
+    "name": "Brian Ortega",
+    "category": "Featherweight",
+    "record": "16-4-0",
+    "customFact": null
+  },
+  {
+    "name": "Dan Ige",
+    "category": "Featherweight",
+    "record": "18-9-0",
+    "customFact": null
+  },
+  {
+    "name": "Edmen Shahbazyan",
+    "category": "Featherweight",
+    "record": "13-5-0",
+    "customFact": null
+  },
+  {
+    "name": "Nathaniel Wood",
+    "category": "Featherweight",
+    "record": "20-6-0",
+    "customFact": null
+  },
+  {
+    "name": "Justin Gaethje",
+    "category": "Lightweight • Champion",
+    "record": "28-5-0",
+    "customFact": "💥 NAJUZBUDLJIVIJI BORAC: Nosilac BMF pojasa (Baddest Motherf***er), poznat po beskompromisnim ratovima, brutalnim lou-kikovima i nokautima u prvoj rundi."
   },
   {
     "name": "Ilia Topuria",
     "category": "Lightweight • #1 Ranked",
     "record": "17-0-0",
+    "customFact": null
+  },
+  {
+    "name": "Arman Tsarukyan",
+    "category": "Lightweight • #2 Ranked",
+    "record": "23-3-0",
+    "customFact": null
+  },
+  {
+    "name": "Charles Oliveira",
+    "category": "Lightweight • #3 Ranked",
+    "record": "36-11-0",
+    "customFact": null
+  },
+  {
+    "name": "Max Holloway",
+    "category": "Lightweight • #4 Ranked",
+    "record": "27-8-0",
+    "customFact": null
+  },
+  {
+    "name": "Paddy Pimblett",
+    "category": "Lightweight • #5 Ranked",
+    "record": "23-4-0",
+    "customFact": null
+  },
+  {
+    "name": "Quillan Salkilld",
+    "category": "Lightweight • #6 Ranked",
+    "record": "13-1-0",
+    "customFact": null
+  },
+  {
+    "name": "Tom Nolan",
+    "category": "Lightweight • #7 Ranked",
+    "record": "8-1-0",
+    "customFact": null
+  },
+  {
+    "name": "Benoît Saint Denis",
+    "category": "Lightweight • #8 Ranked",
+    "record": "17-3-0",
+    "customFact": null
+  },
+  {
+    "name": "Mateusz Gamrot",
+    "category": "Lightweight • #9 Ranked",
+    "record": "25-4-0",
+    "customFact": null
+  },
+  {
+    "name": "Mauricio Ruffy",
+    "category": "Lightweight • #10 Ranked",
+    "record": "13-2-0",
+    "customFact": null
+  },
+  {
+    "name": "Grant Dawson",
+    "category": "Lightweight • #11 Ranked",
+    "record": "22-3-1",
+    "customFact": null
+  },
+  {
+    "name": "Tofiq Musayev",
+    "category": "Lightweight • #12 Ranked",
+    "record": "23-5-0",
+    "customFact": null
+  },
+  {
+    "name": "Rafael Fiziev",
+    "category": "Lightweight • #13 Ranked",
+    "record": "12-3-0",
+    "customFact": null
+  },
+  {
+    "name": "Renato Moicano",
+    "category": "Lightweight • #14 Ranked",
+    "record": "20-7-1",
+    "customFact": null
+  },
+  {
+    "name": "Esteban Ribovics",
+    "category": "Lightweight • #15 Ranked",
+    "record": "14-2-0",
+    "customFact": null
+  },
+  {
+    "name": "Dustin Poirier",
+    "category": "Lightweight",
+    "record": "30-9-0",
+    "customFact": null
+  },
+  {
+    "name": "Dan Hooker",
+    "category": "Lightweight",
+    "record": "24-14-0",
+    "customFact": null
+  },
+  {
+    "name": "Jalin Turner",
+    "category": "Lightweight",
+    "record": "14-8-0",
+    "customFact": null
+  },
+  {
+    "name": "Beneil Dariush",
+    "category": "Lightweight",
+    "record": "22-6-1",
+    "customFact": null
+  },
+  {
+    "name": "Drew Dober",
+    "category": "Lightweight",
+    "record": "27-14-0",
+    "customFact": null
+  },
+  {
+    "name": "Islam Makhachev",
+    "category": "Welterweight • Champion",
+    "record": "29-1-0",
+    "customFact": "👑 DOMINANTNI ŠAMPION: Vladar lakše kategorije, vrhunski rvač i majstor samboa sa nerealnim pritiskom u parteru i sve boljom stojkom."
+  },
+  {
+    "name": "Carlos Prates",
+    "category": "Welterweight • #1 Ranked",
+    "record": "24-7-0",
+    "customFact": null
+  },
+  {
+    "name": "Ian Machado Garry",
+    "category": "Welterweight • #2 Ranked",
+    "record": "17-2-0",
+    "customFact": null
+  },
+  {
+    "name": "Michael Morales",
+    "category": "Welterweight • #3 Ranked",
+    "record": "19-0-0",
+    "customFact": null
+  },
+  {
+    "name": "Jack Della Maddalena",
+    "category": "Welterweight • #4 Ranked",
+    "record": "18-4-0",
+    "customFact": null
+  },
+  {
+    "name": "Sean Brady",
+    "category": "Welterweight • #5 Ranked",
+    "record": "19-2-0",
+    "customFact": null
+  },
+  {
+    "name": "Gabriel Bonfim",
+    "category": "Welterweight • #6 Ranked",
+    "record": "20-1-0",
+    "customFact": null
+  },
+  {
+    "name": "Belal Muhammad",
+    "category": "Welterweight • #7 Ranked",
+    "record": "24-6-1",
+    "customFact": null
+  },
+  {
+    "name": "Mike Malott",
+    "category": "Welterweight • #8 Ranked",
+    "record": "15-2-1",
+    "customFact": null
+  },
+  {
+    "name": "Uroš Medić",
+    "category": "Welterweight • #9 Ranked",
+    "record": "14-3-0",
+    "customFact": null
+  },
+  {
+    "name": "Leon Edwards",
+    "category": "Welterweight • #10 Ranked",
+    "record": "22-6-1",
+    "customFact": null
+  },
+  {
+    "name": "Kamaru Usman",
+    "category": "Welterweight • #11 Ranked",
+    "record": "21-5-0",
+    "customFact": null
+  },
+  {
+    "name": "Joaquin Buckley",
+    "category": "Welterweight • #12 Ranked",
+    "record": "21-9-0",
+    "customFact": null
+  },
+  {
+    "name": "Yaroslav Amosov",
+    "category": "Welterweight • #13 Ranked",
+    "record": "30-1-0",
+    "customFact": null
+  },
+  {
+    "name": "Jacobe Smith",
+    "category": "Welterweight • #14 Ranked",
+    "record": "14-0-0",
+    "customFact": null
+  },
+  {
+    "name": "Kevin Holland",
+    "category": "Welterweight • #15 Ranked",
+    "record": "29-15-1",
+    "customFact": null
+  },
+  {
+    "name": "Stephen Thompson",
+    "category": "Welterweight",
+    "record": "17-9-1",
+    "customFact": null
+  },
+  {
+    "name": "Shavkat Rakhmonov",
+    "category": "Welterweight",
+    "record": "18-0-0",
+    "customFact": null
+  },
+  {
+    "name": "Daniel Rodriguez",
+    "category": "Welterweight",
+    "record": "20-6-0",
+    "customFact": null
+  },
+  {
+    "name": "Gilbert Burns",
+    "category": "Welterweight",
+    "record": "22-8-0",
+    "customFact": null
+  },
+  {
+    "name": "Gunnar Nelson",
+    "category": "Welterweight",
+    "record": "19-5-1",
+    "customFact": null
+  },
+  {
+    "name": "Sean Strickland",
+    "category": "Middleweight • Champion",
+    "record": "31-7-0",
+    "customFact": "🛡️ KRALJ A-GAPA: Bivši šampion srednje kategorije, specifičan po nekonvencionalnom stilu, odličnom prednjom direktu (jab) i neverovatnoj izdržljivosti."
+  },
+  {
+    "name": "Khamzat Chimaev",
+    "category": "Middleweight • #1 Ranked",
+    "record": "15-0-0",
+    "customFact": null
+  },
+  {
+    "name": "Dricus Du Plessis",
+    "category": "Middleweight • #2 Ranked",
+    "record": "22-2-0",
+    "customFact": null
+  },
+  {
+    "name": "Nassourdine Imavov",
+    "category": "Middleweight • #3 Ranked",
+    "record": "15-4-0",
+    "customFact": null
+  },
+  {
+    "name": "Brendan Allen",
+    "category": "Middleweight • #4 Ranked",
+    "record": "24-6-0",
+    "customFact": null
+  },
+  {
+    "name": "Joe Pyfer",
+    "category": "Middleweight • #5 Ranked",
+    "record": "13-3-0",
+    "customFact": null
+  },
+  {
+    "name": "Caio Borralho",
+    "category": "Middleweight • #6 Ranked",
+    "record": "17-1-0",
+    "customFact": null
+  },
+  {
+    "name": "Gregory Rodrigues",
+    "category": "Middleweight • #7 Ranked",
+    "record": "16-5-0",
+    "customFact": null
+  },
+  {
+    "name": "Anthony Hernandez",
+    "category": "Middleweight • #8 Ranked",
+    "record": "13-2-0",
+    "customFact": null
+  },
+  {
+    "name": "Abus Magomedov",
+    "category": "Middleweight • #9 Ranked",
+    "record": "27-6-1",
+    "customFact": null
+  },
+  {
+    "name": "Israel Adesanya",
+    "category": "Middleweight • #10 Ranked",
+    "record": "24-4-0",
+    "customFact": null
+  },
+  {
+    "name": "Ikram Aliskerov",
+    "category": "Middleweight • #11 Ranked",
+    "record": "15-2-0",
+    "customFact": null
+  },
+  {
+    "name": "Christian Leroy Duncan",
+    "category": "Middleweight • #12 Ranked",
+    "record": "11-2-0",
+    "customFact": null
+  },
+  {
+    "name": "Bo Nickal",
+    "category": "Middleweight • #13 Ranked",
+    "record": "7-0-0",
+    "customFact": null
+  },
+  {
+    "name": "Roman Kopylov",
+    "category": "Middleweight • #14 Ranked",
+    "record": "13-3-0",
+    "customFact": null
+  },
+  {
+    "name": "Edmen Shahbazyan",
+    "category": "Middleweight • #15 Ranked",
+    "record": "13-5-0",
+    "customFact": null
+  },
+  {
+    "name": "Robert Whittaker",
+    "category": "Middleweight",
+    "record": "26-8-0",
+    "customFact": null
+  },
+  {
+    "name": "Paulo Costa",
+    "category": "Middleweight",
+    "record": "14-4-0",
+    "customFact": null
+  },
+  {
+    "name": "Shara Magomedov",
+    "category": "Middleweight",
+    "record": "15-0-0",
+    "customFact": null
+  },
+  {
+    "name": "Marvin Vettori",
+    "category": "Middleweight",
+    "record": "19-7-1",
+    "customFact": null
+  },
+  {
+    "name": "Michel Pereira",
+    "category": "Middleweight",
+    "record": "31-12-0",
+    "customFact": null
+  },
+  {
+    "name": "Alex Pereira",
+    "category": "Light Heavyweight • Champion",
+    "record": "12-2-0",
+    "customFact": null
+  },
+  {
+    "name": "Magomed Ankalaev",
+    "category": "Light Heavyweight • #1 Ranked",
+    "record": "19-1-1",
+    "customFact": null
+  },
+  {
+    "name": "Jan Błachowicz",
+    "category": "Light Heavyweight • #2 Ranked",
+    "record": "29-10-1",
+    "customFact": null
+  },
+  {
+    "name": "Jiri Prochazka",
+    "category": "Light Heavyweight • #3 Ranked",
+    "record": "30-5-1",
+    "customFact": null
+  },
+  {
+    "name": "Jamahal Hill",
+    "category": "Light Heavyweight • #4 Ranked",
+    "record": "12-2-0",
+    "customFact": null
+  },
+  {
+    "name": "Aleksandar Rakić",
+    "category": "Light Heavyweight • #5 Ranked",
+    "record": "14-5-0",
+    "customFact": null
+  },
+  {
+    "name": "Johnny Walker",
+    "category": "Light Heavyweight • #6 Ranked",
+    "record": "21-9-0",
+    "customFact": null
+  },
+  {
+    "name": "Nikita Krylov",
+    "category": "Light Heavyweight • #7 Ranked",
+    "record": "30-9-0",
+    "customFact": null
+  },
+  {
+    "name": "Volkan Oezdemir",
+    "category": "Light Heavyweight • #8 Ranked",
+    "record": "20-7-0",
+    "customFact": null
+  },
+  {
+    "name": "Anthony Smith",
+    "category": "Light Heavyweight • #9 Ranked",
+    "record": "38-20-0",
+    "customFact": null
+  },
+  {
+    "name": "Ryan Spann",
+    "category": "Light Heavyweight • #10 Ranked",
+    "record": "22-10-0",
+    "customFact": null
+  },
+  {
+    "name": "Khalil Rountree Jr.",
+    "category": "Light Heavyweight • #11 Ranked",
+    "record": "14-6-0",
+    "customFact": null
+  },
+  {
+    "name": "Azamat Murzakanov",
+    "category": "Light Heavyweight • #12 Ranked",
+    "record": "14-0-0",
+    "customFact": null
+  },
+  {
+    "name": "Dominick Reyes",
+    "category": "Light Heavyweight • #13 Ranked",
+    "record": "13-4-0",
+    "customFact": null
+  },
+  {
+    "name": "Alonzo Menifield",
+    "category": "Light Heavyweight • #14 Ranked",
+    "record": "15-4-1",
+    "customFact": null
+  },
+  {
+    "name": "Vitor Petrino",
+    "category": "Light Heavyweight • #15 Ranked",
+    "record": "11-1-0",
+    "customFact": null
+  },
+  {
+    "name": "Carlos Ulberg",
+    "category": "Light Heavyweight",
+    "record": "10-1-0",
+    "customFact": "🎯 OPASAN UDARAČ: Uzlet u poluteškoj kategoriji, član City Kickboxing tima, poznat po atraktivnim i preciznim nokautima."
+  },
+  {
+    "name": "Dustin Jacoby",
+    "category": "Light Heavyweight",
+    "record": "19-9-1",
+    "customFact": null
+  },
+  {
+    "name": "Kennedy Nzechukwu",
+    "category": "Light Heavyweight",
+    "record": "12-5-0",
+    "customFact": null
+  },
+  {
+    "name": "Ion Cutelaba",
+    "category": "Light Heavyweight",
+    "record": "17-10-1",
+    "customFact": null
+  },
+  {
+    "name": "Bogdan Guskov",
+    "category": "Light Heavyweight",
+    "record": "16-3-0",
+    "customFact": null
+  },
+  {
+    "name": "Ciryl Gane",
+    "category": "Heavyweight • Champion",
+    "record": "14-2-0",
+    "customFact": "⚡ TEŠKAŠ SA BRZINOM LAKE KATEGORIJE: Izuzetno pokretljiv teškaš vrhunske tehnike, majstor tajlandskog boksa i bivši privremeni šampion."
+  },
+  {
+    "name": "Tom Aspinall",
+    "category": "Heavyweight • #1 Ranked",
+    "record": "15-3-0",
+    "customFact": null
+  },
+  {
+    "name": "Alexander Volkov",
+    "category": "Heavyweight • #2 Ranked",
+    "record": "41-11-0",
+    "customFact": null
+  },
+  {
+    "name": "Alex Pereira",
+    "category": "Heavyweight • #3 Ranked",
+    "record": "13-4-0",
+    "customFact": null
+  },
+  {
+    "name": "Sergei Pavlovich",
+    "category": "Heavyweight • #4 Ranked",
+    "record": "21-3-0",
+    "customFact": null
+  },
+  {
+    "name": "Josh Hokit",
+    "category": "Heavyweight • #5 Ranked",
+    "record": "10-0-0",
+    "customFact": null
+  },
+  {
+    "name": "Curtis Blaydes",
+    "category": "Heavyweight • #6 Ranked",
+    "record": "20-6-0",
+    "customFact": null
+  },
+  {
+    "name": "Rizvan Kuniev",
+    "category": "Heavyweight • #7 Ranked",
+    "record": "14-4-1",
+    "customFact": null
+  },
+  {
+    "name": "Waldo Cortes-Acosta",
+    "category": "Heavyweight • #8 Ranked",
+    "record": "17-4-0",
+    "customFact": null
+  },
+  {
+    "name": "Vitor Petrino",
+    "category": "Heavyweight • #9 Ranked",
+    "record": "15-2-0",
+    "customFact": null
+  },
+  {
+    "name": "Mario Pinto",
+    "category": "Heavyweight • #10 Ranked",
+    "record": "13-0-0",
+    "customFact": null
+  },
+  {
+    "name": "Valter Walker",
+    "category": "Heavyweight • #11 Ranked",
+    "record": "16-1-0",
+    "customFact": null
+  },
+  {
+    "name": "Johnny Walker",
+    "category": "Heavyweight • #12 Ranked",
+    "record": "23-10-0",
+    "customFact": null
+  },
+  {
+    "name": "Brando Pericic",
+    "category": "Heavyweight • #13 Ranked",
+    "record": "7-1-0",
+    "customFact": null
+  },
+  {
+    "name": "Serghei Spivac",
+    "category": "Heavyweight • #14 Ranked",
+    "record": "18-7-0",
+    "customFact": null
+  },
+  {
+    "name": "Anthony Wint",
+    "category": "Heavyweight • #15 Ranked",
+    "record": "9-0-0",
+    "customFact": null
+  },
+  {
+    "name": "Jailton Almeida",
+    "category": "Heavyweight",
+    "record": "21-3-0",
+    "customFact": null
+  },
+  {
+    "name": "Derrick Lewis",
+    "category": "Heavyweight",
+    "record": "28-12-0",
+    "customFact": null
+  },
+  {
+    "name": "Jairzinho Rozenstruik",
+    "category": "Heavyweight",
+    "record": "15-6-0",
+    "customFact": null
+  },
+  {
+    "name": "Marcos Rogério de Lima",
+    "category": "Heavyweight",
+    "record": "22-10-1",
+    "customFact": null
+  },
+  {
+    "name": "Mick Parkin",
+    "category": "Heavyweight",
+    "record": "10-0-0",
     "customFact": null
   }
 ]
