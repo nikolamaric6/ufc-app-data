@@ -43,5 +43,49 @@
       "PADDY PIMBLETT VS RENATO MOICANO",
       "MOLLY MCCANN VS BRUNA BRASIL"
     ]
+  },
+  {
+    "id": "ufc-326-sydney",
+    "title": "UFC 326: SYDNEY",
+    "mainEvent": "ALEXANDER VOLKANOVSKI (C) VS DIEGO LOPES",
+    "date": "Feb 14, 2027",
+    "location": "Sydney, Australia",
+    "arena": "Qudos Bank Arena",
+    "posterUrl": "",
+    "fightCard": [
+      "ALEXANDER VOLKANOVSKI (C) VS DIEGO LOPES",
+      "DAN HOOKER VS MATEUSZ GAMROT",
+      "STEVE ERCEG VS KAI KARA-FRANCE",
+      "CARLOS ULBERG VS JAN BLACHOWICZ"
+    ]
+  },
+  {
+    "id": "ufc-paris-2027",
+    "title": "UFC FIGHT NIGHT: PARIS",
+    "mainEvent": "BENOIT SAINT DENIS VS RAFAEL FIZIEV",
+    "date": "Mar 13, 2027",
+    "location": "Paris, France",
+    "arena": "Accor Arena",
+    "posterUrl": "",
+    "fightCard": [
+      "BENOIT SAINT DENIS VS RAFAEL FIZIEV",
+      "NASSOURDINE IMAVOV VS BRENDAN ALLEN",
+      "MANEL KAPE VS ALEXANDRE PANTOJA"
+    ]
+  },
+  {
+    "id": "ufc-327-miami",
+    "title": "UFC 327: MIAMI",
+    "mainEvent": "ISLAM MAKHACHEV (C) VS CARLOS PRATES",
+    "date": "Apr 10, 2027",
+    "location": "Miami, FL, USA",
+    "arena": "Kaseya Center",
+    "posterUrl": "",
+    "fightCard": [
+      "ISLAM MAKHACHEV (C) VS CARLOS PRATES",
+      "SEAN O'MALLEY VS MERAB DVALISHVILI",
+      "JIRI PROCHAZKA VS KHALIL ROUNTREE JR.",
+      "JOAQUIN BUCKLEY VS MICHAEL MORALES"
+    ]
   }
 ]
